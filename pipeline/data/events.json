@@ -24428,5 +24428,42 @@
   "cpu": "Ultra 5 125H",
   "price": 3979.0,
   "prev": 3979.0
+ },
+ {
+  "type": "price",
+  "ts": "2026-11-30T01:14:39+07:00",
+  "unit_id": "130766858641415",
+  "model": "RedmiBook Pro 14",
+  "cpu": "Ultra 7 255H",
+  "price": 5709.0,
+  "prev": 5769.0
+ },
+ {
+  "type": "price",
+  "ts": "2026-11-30T01:14:39+07:00",
+  "unit_id": "130363470388231",
+  "model": "RedmiBook Pro 14",
+  "cpu": "Ultra 5 225H",
+  "price": 5129.0,
+  "prev": 5149.0
+ },
+ {
+  "type": "price",
+  "ts": "2026-11-30T01:14:39+07:00",
+  "unit_id": "130853534965760",
+  "model": "RedmiBook Pro 14",
+  "cpu": "Ultra 7 255H",
+  "price": 5899.0,
+  "prev": 5939.0
+ },
+ {
+  "type": "new",
+  "ts": "2026-11-30T01:14:39+07:00",
+  "unit_id": "130860557285378",
+  "model": "RedmiBook Pro 14",
+  "cpu": "Ultra 5 225H",
+  "price": 4989.0,
+  "prev": null,
+  "lot_first": "2026-10-23T14:23:15+07:00"
  }
 ]
