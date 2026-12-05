@@ -25498,5 +25498,197 @@
   "cpu": "Ryzen 5 5600H",
   "price": 1839.0,
   "prev": 1839.0
+ },
+ {
+  "type": "price",
+  "ts": "2026-12-05T11:27:26+07:00",
+  "unit_id": "130048263738480",
+  "model": "RedmiBook Pro 14",
+  "cpu": "Ryzen 5 5500U",
+  "price": 1929.0,
+  "prev": 1939.0
+ },
+ {
+  "type": "price",
+  "ts": "2026-12-05T11:27:26+07:00",
+  "unit_id": "129732636062745",
+  "model": "RedmiBook Pro 14",
+  "cpu": "Intel i5 11-го пок.",
+  "price": 2089.0,
+  "prev": 2099.0
+ },
+ {
+  "type": "price",
+  "ts": "2026-12-05T11:27:26+07:00",
+  "unit_id": "130121180657667",
+  "model": "RedmiBook Pro 14",
+  "cpu": "Ryzen 5 6600H",
+  "price": 2039.0,
+  "prev": 1909.0
+ },
+ {
+  "type": "price",
+  "ts": "2026-12-05T11:27:26+07:00",
+  "unit_id": "129773096948737",
+  "model": "RedmiBook Pro 14",
+  "cpu": "Ryzen 5 6600H",
+  "price": 2059.0,
+  "prev": 2109.0
+ },
+ {
+  "type": "price",
+  "ts": "2026-12-05T11:27:26+07:00",
+  "unit_id": "129949548158976",
+  "model": "RedmiBook Pro 14",
+  "cpu": "Ryzen 5 6600H",
+  "price": 2179.0,
+  "prev": 2249.0
+ },
+ {
+  "type": "price",
+  "ts": "2026-12-05T11:27:26+07:00",
+  "unit_id": "128723996129306",
+  "model": "REDMI Book 14",
+  "cpu": "Core 5 210H",
+  "price": 2489.0,
+  "prev": 2869.0
+ },
+ {
+  "type": "price",
+  "ts": "2026-12-05T11:27:26+07:00",
+  "unit_id": "130718115586052",
+  "model": "RedmiBook Pro 14",
+  "cpu": "Ultra 5 125H",
+  "price": 3059.0,
+  "prev": 3069.0
+ },
+ {
+  "type": "price",
+  "ts": "2026-12-05T11:27:26+07:00",
+  "unit_id": "130716135861249",
+  "model": "RedmiBook Pro 14",
+  "cpu": "Ultra 5 125H",
+  "price": 3099.0,
+  "prev": 3079.0
+ },
+ {
+  "type": "price",
+  "ts": "2026-12-05T11:27:26+07:00",
+  "unit_id": "130211938590722",
+  "model": "RedmiBook Pro 14",
+  "cpu": "Ultra 5 125H",
+  "price": 3669.0,
+  "prev": 3689.0
+ },
+ {
+  "type": "price",
+  "ts": "2026-12-05T11:27:26+07:00",
+  "unit_id": "128451722369031",
+  "model": "RedmiBook Pro 14",
+  "cpu": "Ultra 5 125H",
+  "price": 3759.0,
+  "prev": 3769.0
+ },
+ {
+  "type": "price",
+  "ts": "2026-12-05T11:27:26+07:00",
+  "unit_id": "130132781062163",
+  "model": "RedmiBook Pro 14",
+  "cpu": "Ultra 5 125H",
+  "price": 3879.0,
+  "prev": 3899.0
+ },
+ {
+  "type": "price",
+  "ts": "2026-12-05T11:27:26+07:00",
+  "unit_id": "130586687067140",
+  "model": "RedmiBook Pro 14",
+  "cpu": "Ultra 5 125H",
+  "price": 3819.0,
+  "prev": 3809.0
+ },
+ {
+  "type": "price",
+  "ts": "2026-12-05T11:27:26+07:00",
+  "unit_id": "130768039843840",
+  "model": "RedmiBook Pro 14",
+  "cpu": "Ultra 5 125H",
+  "price": 3879.0,
+  "prev": 3899.0
+ },
+ {
+  "type": "price",
+  "ts": "2026-12-05T11:27:26+07:00",
+  "unit_id": "130896016465920",
+  "model": "RedmiBook Pro 14",
+  "cpu": "Ultra 5 125H",
+  "price": 3649.0,
+  "prev": 3739.0
+ },
+ {
+  "type": "price",
+  "ts": "2026-12-05T11:27:26+07:00",
+  "unit_id": "130991426904067",
+  "model": "RedmiBook Pro 14",
+  "cpu": "Ultra 5 125H",
+  "price": 3249.0,
+  "prev": 3219.0
+ },
+ {
+  "type": "price",
+  "ts": "2026-12-05T11:27:26+07:00",
+  "unit_id": "130033649735695",
+  "model": "RedmiBook Pro 14",
+  "cpu": "Ultra 5 125H",
+  "price": 3619.0,
+  "prev": 3609.0
+ },
+ {
+  "type": "new",
+  "ts": "2026-12-05T11:27:26+07:00",
+  "unit_id": "131126846299139",
+  "model": "RedmiBook Pro 14",
+  "cpu": "Ultra 5 125H",
+  "price": 3409.0,
+  "prev": null,
+  "lot_first": "2026-10-23T14:10:00+07:00"
+ },
+ {
+  "type": "new",
+  "ts": "2026-12-05T11:27:26+07:00",
+  "unit_id": "131034339879941",
+  "model": "RedmiBook Pro 14",
+  "cpu": "Intel i7 11-го пок.",
+  "price": 1939.0,
+  "prev": null,
+  "lot_first": "2026-10-23T14:10:00+07:00"
+ },
+ {
+  "type": "new",
+  "ts": "2026-12-05T11:27:26+07:00",
+  "unit_id": "129760452681732",
+  "model": "RedmiBook Pro 14",
+  "cpu": "Intel i5 12-го пок.",
+  "price": 2279.0,
+  "prev": null,
+  "lot_first": "2026-10-23T14:10:00+07:00"
+ },
+ {
+  "type": "sold",
+  "ts": "2026-12-05T11:27:26+07:00",
+  "unit_id": "131039680792582",
+  "model": "RedmiBook Pro 14",
+  "cpu": "Ryzen 7 5700U",
+  "price": 2359.0,
+  "prev": 2359.0
+ },
+ {
+  "type": "sold",
+  "ts": "2026-12-05T11:27:26+07:00",
+  "unit_id": "130851887667214",
+  "model": "RedmiBook Pro 14",
+  "cpu": "Ultra 5 125H",
+  "price": 3519.0,
+  "prev": 3519.0
  }
 ]
