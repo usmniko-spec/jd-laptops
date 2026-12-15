@@ -5,10 +5,10 @@
   "pass": 3
  },
  "consec_blocks": 0,
- "probe_cursor": 106,
- "lot_cursor": 6,
- "runs": 832,
- "last_run": "2026-12-15T09:35:48+07:00",
+ "probe_cursor": 110,
+ "lot_cursor": 3,
+ "runs": 833,
+ "last_run": "2026-12-16T05:05:38+07:00",
  "backoff_until": null,
  "last_block": "challenge",
  "stats": {
